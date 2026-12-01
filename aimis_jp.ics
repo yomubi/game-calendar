@@ -17,17 +17,6 @@ URL:https://dmm-imys.com/news/event261118/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:5e1b6574b2@lumia.local
-DTSTAMP:20261120T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:あいミス | [イベント] イベント『名探偵見参！』
- 終了！
-DESCRIPTION:https://dmm-imys.com/news/eventend261120/
-URL:https://dmm-imys.com/news/eventend261120/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:0115ac514c@lumia.local
 DTSTAMP:20261127T000000Z
 DTSTART:20261127T080000Z
@@ -47,6 +36,17 @@ SUMMARY:あいミス | [召喚] ソフィピックアップ秘跡召喚開
  催！
 DESCRIPTION:https://dmm-imys.com/news/gacha261127/
 URL:https://dmm-imys.com/news/gacha261127/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10e5e5f810@lumia.local
+DTSTAMP:20261130T000000Z
+DTSTART:20261130T080000Z
+DTEND:20261202T075900Z
+SUMMARY:あいミス | [召喚] 期間限定『秘跡・深憶ステップ
+ アップ装集召喚』開催！！
+DESCRIPTION:https://dmm-imys.com/news/gacha261130/
+URL:https://dmm-imys.com/news/gacha261130/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
