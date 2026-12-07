@@ -6,17 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:あいミス（日服）— 活动
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:da6b1a1999@lumia.local
-DTSTAMP:20261118T000000Z
-DTSTART:20261118T030000Z
-DTEND:20261129T035900Z
-SUMMARY:あいミス | [イベント] イベント『異文化の風を感
- じよう』開催！
-DESCRIPTION:https://dmm-imys.com/news/event261118/
-URL:https://dmm-imys.com/news/event261118/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:0115ac514c@lumia.local
 DTSTAMP:20261127T000000Z
 DTSTART:20261127T080000Z
@@ -47,6 +36,17 @@ SUMMARY:あいミス | [召喚] 期間限定『秘跡・深憶ステップ
  アップ装集召喚』開催！！
 DESCRIPTION:https://dmm-imys.com/news/gacha261130/
 URL:https://dmm-imys.com/news/gacha261130/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bfc328cb00@lumia.local
+DTSTAMP:20261207T000000Z
+DTSTART:20261207T030000Z
+DTEND:20261220T035900Z
+SUMMARY:あいミス | [イベント] イベント『深海に降る雪と
+ 祝福』開催！
+DESCRIPTION:https://dmm-imys.com/news/event261207/
+URL:https://dmm-imys.com/news/event261207/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
