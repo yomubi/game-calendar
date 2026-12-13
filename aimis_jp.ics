@@ -27,4 +27,15 @@ DESCRIPTION:https://dmm-imys.com/news/event261207/
 URL:https://dmm-imys.com/news/event261207/
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:5b6dcafaf3@lumia.local
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:あいミス | [イベント] 【予告】イベント『冬のマ
+ ーケット開催！』開催！！
+DESCRIPTION:https://dmm-imys.com/news/event261212/
+URL:https://dmm-imys.com/news/event261212/
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
