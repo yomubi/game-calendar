@@ -17,17 +17,6 @@ URL:https://dmm-imys.com/news/event261207/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:7904581755@lumia.local
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:あいミス | [イベント] イベント『森の中のお茶会
- 』終了！
-DESCRIPTION:https://dmm-imys.com/news/eventend261208/
-URL:https://dmm-imys.com/news/eventend261208/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:99daa847b5@lumia.local
 DTSTAMP:20261214T000000Z
 DTSTART:20261214T030000Z
@@ -47,6 +36,17 @@ SUMMARY:あいミス | [召喚] セシルピックアップ秘跡召喚開
  催！
 DESCRIPTION:https://dmm-imys.com/news/gacha261216/
 URL:https://dmm-imys.com/news/gacha261216/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8dda4bf26e@lumia.local
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:あいミス | [召喚] 【予告】一部召喚・蒼片/蒼粒
+ 子ショップへの聖装追加のお知らせ
+DESCRIPTION:https://dmm-imys.com/news/info261218/
+URL:https://dmm-imys.com/news/info261218/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
