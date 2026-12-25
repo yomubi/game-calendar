@@ -49,4 +49,26 @@ DESCRIPTION:https://dmm-imys.com/news/info261218/
 URL:https://dmm-imys.com/news/info261218/
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:aedc0aaa02@lumia.local
+DTSTAMP:20261225T000000Z
+DTSTART:20261225T080000Z
+DTEND:20270105T035900Z
+SUMMARY:あいミス | [イベント] イベント『新春の空に響く
+ 歌声』開催！
+DESCRIPTION:https://dmm-imys.com/news/event261225/
+URL:https://dmm-imys.com/news/event261225/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6887b783c8@lumia.local
+DTSTAMP:20261225T000000Z
+DTSTART:20261224T150000Z
+DTEND:20261231T145900Z
+SUMMARY:あいミス | [召喚] ヴァレリアピックアップ秘跡召
+ 喚開催！
+DESCRIPTION:https://dmm-imys.com/news/gacha261225/
+URL:https://dmm-imys.com/news/gacha261225/
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
