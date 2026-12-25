@@ -16,45 +16,13 @@ DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-29
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:301bf854a7@lumia.local
+UID:92e04b6aec@lumia.local
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261230
-SUMMARY:モンスター娘TD | メナージュ
+SUMMARY:モンスター娘TD | メナージュ(火)復刻変異ボス討
+ 伐イベント
 DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-29 
- メンテ迄）
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:56a19ec542@lumia.local
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261224
-SUMMARY:モンスター娘TD | 復刻 超TD祭りHALLOWEENFESTIVAL全タ
- ワーディフェンスで大討伐
-DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-23 
- メンテ迄）
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:85cc041cb6@lumia.local
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261224
-SUMMARY:モンスター娘TD | 復刻 異世界とらべるとらいあん
- ぐる
-DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-23 
- メンテ迄）
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b7775ec2d5@lumia.local
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261224
-SUMMARY:モンスター娘TD | 復刻 異世界英雄クライシス※大
- 討伐は復刻報酬再入手可復刻変異ボス討伐イベント
-DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-23 
  メンテ迄）
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -62,10 +30,10 @@ BEGIN:VEVENT
 UID:977d4c33ad@lumia.local
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261224
-SUMMARY:モンスター娘TD | 復刻 「金色大回転ゴールデンマ
- ター」
-DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-23 
+DTEND;VALUE=DATE:20261230
+SUMMARY:モンスター娘TD | 「金色大回転ゴールデンマター
+ 」
+DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-29 
  メンテ迄）
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -73,10 +41,9 @@ BEGIN:VEVENT
 UID:5748e6118a@lumia.local
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261224
-SUMMARY:モンスター娘TD | 復刻 「結石製造竜ニードルフラ
- イ」
-DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-23 
+DTEND;VALUE=DATE:20261230
+SUMMARY:モンスター娘TD | 「結石製造竜ニードルフライ」
+DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-29 
  メンテ迄）
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -84,10 +51,9 @@ BEGIN:VEVENT
 UID:ca11dc9fc3@lumia.local
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261224
-SUMMARY:モンスター娘TD | 復刻 「穴掘張型ロットインクー
- ロ」
-DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-23 
+DTEND;VALUE=DATE:20261230
+SUMMARY:モンスター娘TD | 「穴掘張型ロットインクーロ」
+DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-29 
  メンテ迄）
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -95,9 +61,9 @@ BEGIN:VEVENT
 UID:39676bd592@lumia.local
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261224
-SUMMARY:モンスター娘TD | 復刻 「壮絶臨機Mデカイオー」
-DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-23 
+DTEND;VALUE=DATE:20261230
+SUMMARY:モンスター娘TD | 「壮絶臨機Mデカイオー」
+DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-29 
  メンテ迄）
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -105,9 +71,9 @@ BEGIN:VEVENT
 UID:ecd13c654d@lumia.local
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261224
-SUMMARY:モンスター娘TD | 復刻 「深結穴鏡ニョタグン」
-DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-23 
+DTEND;VALUE=DATE:20261230
+SUMMARY:モンスター娘TD | 「深結穴鏡ニョタグン」
+DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-29 
  メンテ迄）
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -115,9 +81,9 @@ BEGIN:VEVENT
 UID:cd79bce5a5@lumia.local
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261224
-SUMMARY:モンスター娘TD | 復刻 「灼熱噴然スペラヴァ」
-DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-23 
+DTEND;VALUE=DATE:20261230
+SUMMARY:モンスター娘TD | 「灼熱噴然スペラヴァ」
+DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-29 
  メンテ迄）
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -125,9 +91,9 @@ BEGIN:VEVENT
 UID:d8699113b6@lumia.local
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261224
-SUMMARY:モンスター娘TD | 復刻 「煩悶淫竜オンブラネラ」
-DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-23 
+DTEND;VALUE=DATE:20261230
+SUMMARY:モンスター娘TD | 「煩悶淫竜オンブラネラ」
+DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-29 
  メンテ迄）
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -135,10 +101,9 @@ BEGIN:VEVENT
 UID:7282989cdf@lumia.local
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261224
-SUMMARY:モンスター娘TD | 復刻 「愛造暴玩ドラヴァッシュ
- 」
-DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-23 
+DTEND;VALUE=DATE:20261230
+SUMMARY:モンスター娘TD | 「愛造暴玩ドラヴァッシュ」
+DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-29 
  メンテ迄）
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -146,26 +111,25 @@ BEGIN:VEVENT
 UID:348d30a3e9@lumia.local
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261224
-SUMMARY:モンスター娘TD | 復刻 「爆食爆漢バーンモッサム
- 」
-DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-23 
+DTEND;VALUE=DATE:20261230
+SUMMARY:モンスター娘TD | 「爆食爆漢バーンモッサム」
+DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-29 
  メンテ迄）
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ac376e11d9@lumia.local
+UID:3bcfc22a54@lumia.local
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261224
-SUMMARY:モンスター娘TD | 復刻 「業炎金球ジェレゾンネ」
-  12/17 ～ 12/29 TD祭り後夜祭キャンペーン ◆メインスト
- ーリーのアイテムドロップ率1.5倍 ◆超絶パスログイン
- ボーナスの増加 ◆牧場の報酬3倍 ◆フレンドポイント2
- 倍 12/17 ～ 12/23 「スタートダッシュガチャ」 「おまけ
- 付きスタートダッシュ特別ガチャ」 購入回数リセット
- および再開催 12/23 ～ 初回ログイン後5日間
-DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-23 
+DTEND;VALUE=DATE:20261230
+SUMMARY:モンスター娘TD | 「業炎金球ジェレゾンネ」 12/17 
+ ～ 12/29 500万人突破記念キャンペーン ◆メインストー
+ リー消費スタミナ半減 12/23 ～ 01/04 超絶ワイルドハン
+ ト王決定戦事前CP ◆育成素材クエストのアイテムドロ
+ ップ率1.5倍 12/23 ～ 01/04 「スタートダッシュガチャ」 
+ 「おまけ付きスタートダッシュ特別ガチャ」 購入回数
+ リセットおよび再開催 12/23 ～ 初回ログイン後5日間
+DESCRIPTION:https://monmusu-td.wikiru.jp/  （2026-12-17 ～ 2026-12-29 
  メンテ迄）
 TRANSP:TRANSPARENT
 END:VEVENT
