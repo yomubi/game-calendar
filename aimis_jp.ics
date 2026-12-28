@@ -6,17 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:あいミス（日服）— 活动
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:bfc328cb00@lumia.local
-DTSTAMP:20261207T000000Z
-DTSTART:20261207T030000Z
-DTEND:20261220T035900Z
-SUMMARY:あいミス | [イベント] イベント『深海に降る雪と
- 祝福』開催！
-DESCRIPTION:https://dmm-imys.com/news/event261207/
-URL:https://dmm-imys.com/news/event261207/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:99daa847b5@lumia.local
 DTSTAMP:20261214T000000Z
 DTSTART:20261214T030000Z
@@ -39,17 +28,6 @@ URL:https://dmm-imys.com/news/gacha261216/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:8dda4bf26e@lumia.local
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:あいミス | [召喚] 【予告】一部召喚・蒼片/蒼粒
- 子ショップへの聖装追加のお知らせ
-DESCRIPTION:https://dmm-imys.com/news/info261218/
-URL:https://dmm-imys.com/news/info261218/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:aedc0aaa02@lumia.local
 DTSTAMP:20261225T000000Z
 DTSTART:20261225T080000Z
@@ -69,6 +47,17 @@ SUMMARY:あいミス | [召喚] ヴァレリアピックアップ秘跡召
  喚開催！
 DESCRIPTION:https://dmm-imys.com/news/gacha261225/
 URL:https://dmm-imys.com/news/gacha261225/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10ff9c0dfb@lumia.local
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:あいミス | [召喚] 一部召喚・蒼片/蒼粒子ショッ
+ プへの聖装追加のお知らせ
+DESCRIPTION:https://dmm-imys.com/news/info261225/
+URL:https://dmm-imys.com/news/info261225/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
