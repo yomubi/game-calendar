@@ -17,17 +17,6 @@ URL:https://dmm-imys.com/news/event261214/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:1b55475bb4@lumia.local
-DTSTAMP:20261216T000000Z
-DTSTART:20261215T150000Z
-DTEND:20261222T145900Z
-SUMMARY:あいミス | [召喚] セシルピックアップ秘跡召喚開
- 催！
-DESCRIPTION:https://dmm-imys.com/news/gacha261216/
-URL:https://dmm-imys.com/news/gacha261216/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:aedc0aaa02@lumia.local
 DTSTAMP:20261225T000000Z
 DTSTART:20261225T080000Z
@@ -58,6 +47,28 @@ SUMMARY:あいミス | [召喚] 一部召喚・蒼片/蒼粒子ショッ
  プへの聖装追加のお知らせ
 DESCRIPTION:https://dmm-imys.com/news/info261225/
 URL:https://dmm-imys.com/news/info261225/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:19fd0e9572@lumia.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:あいミス | [イベント] 【予告】イベント『あなた
+ の本音を聞かせて』開催！！
+DESCRIPTION:https://dmm-imys.com/news/event261230/
+URL:https://dmm-imys.com/news/event261230/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e30008f56@lumia.local
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T080000Z
+DTEND:20270105T075900Z
+SUMMARY:あいミス | [召喚] 期間限定『秘跡・深憶ステップ
+ アップ装集召喚』開催！！
+DESCRIPTION:https://dmm-imys.com/news/gacha261231/
+URL:https://dmm-imys.com/news/gacha261231/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
