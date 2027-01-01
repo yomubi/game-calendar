@@ -50,17 +50,6 @@ URL:https://dmm-imys.com/news/info261225/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:19fd0e9572@lumia.local
-DTSTAMP:20261230T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:あいミス | [イベント] 【予告】イベント『あなた
- の本音を聞かせて』開催！！
-DESCRIPTION:https://dmm-imys.com/news/event261230/
-URL:https://dmm-imys.com/news/event261230/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:3e30008f56@lumia.local
 DTSTAMP:20261231T000000Z
 DTSTART:20261231T080000Z
@@ -69,6 +58,28 @@ SUMMARY:あいミス | [召喚] 期間限定『秘跡・深憶ステップ
  アップ装集召喚』開催！！
 DESCRIPTION:https://dmm-imys.com/news/gacha261231/
 URL:https://dmm-imys.com/news/gacha261231/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:331e1f1a9e@lumia.local
+DTSTAMP:20270101T000000Z
+DTSTART:20261231T150000Z
+DTEND:20270113T035900Z
+SUMMARY:あいミス | [イベント] イベント『あなたの本音を
+ 聞かせて』開催！
+DESCRIPTION:https://dmm-imys.com/news/event270101/
+URL:https://dmm-imys.com/news/event270101/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10edd78709@lumia.local
+DTSTAMP:20270101T000000Z
+DTSTART:20261231T150000Z
+DTEND:20270113T035900Z
+SUMMARY:あいミス | [イベント] 新春特別イベント『新春万
+ 福！ エクストリーム餅つき大会』開催！！
+DESCRIPTION:https://dmm-imys.com/news/event270101_2/
+URL:https://dmm-imys.com/news/event270101_2/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
